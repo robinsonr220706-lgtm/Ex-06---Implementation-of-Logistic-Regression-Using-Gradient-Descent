@@ -39,8 +39,8 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 ```
 /*
 Program to implement the the Logistic Regression Using Gradient Descent.
-Developed by: AJIN A
-RegisterNumber: 212224230011
+Developed by: Robinson.R 
+RegisterNumber: 212224060218 
 */
 ```
 ```
